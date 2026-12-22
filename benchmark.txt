@@ -1,0 +1,3 @@
+DummyClassifier macro F1: 0.167
+Pipeline macro F1: 0.933
+In-process p95 over 200 requests: 0.68 ms
