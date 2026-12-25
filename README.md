@@ -1,5 +1,9 @@
 # Iris Serve
 
+[Piyush Upadhyay](https://github.com/piyushu69) · Python 3.11
+
+I wanted to separate two questions that are easy to confuse. Does the endpoint reproduce the model’s prediction? And is the model right? [The API tests](test_api.py) check the first question on every holdout row. [The benchmark](bench.py) scores the second against the true labels.
+
 A small FastAPI service that trains a standardized logistic regression model at startup using [scikit-learn’s Iris dataset](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html). It uses 120 training rows and a stratified 30-row holdout with seed 42.
 
 ## Run locally with Python 3.11
